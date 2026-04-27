@@ -339,7 +339,7 @@ function App() {
           </p>
         </div>
         <div className="contact-actions">
-          <a className="primary-button" href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">
+          <a className="primary-button" href="https://wa.me/5531997073763" target="_blank" rel="noreferrer">
             <MessageCircle size={18} />
             Chamar no WhatsApp
           </a>
